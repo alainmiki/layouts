@@ -1,0 +1,30 @@
+
+body{
+
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    text-align: center;
+    gap: 13px;
+}
+
+header{
+    background-color:aqua;
+    padding: 24px 0;
+    flex: 0 0 auto;
+}
+
+main{
+    background-color:purple;
+    padding: 24px 0;
+    flex:1 0 auto ;
+    align-content: center;
+}
+
+footer{
+    grid-area: footer;
+    grid-row: 11/12;
+    background-color:gray;
+    padding: 24px 0;
+    flex: 0 0 auto;
+}
